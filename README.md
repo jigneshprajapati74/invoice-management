@@ -11,7 +11,6 @@ A full-stack invoice management application built with **React (JSX)**, **Node.j
 - ✅ Automatic status updates (DRAFT → PAID)
 - 🎨 Beautiful responsive design with Tailwind CSS
 - 📱 Mobile-friendly interface
-- 🚫 **No Context API or Redux** - Simple state management with useState
 
 ## 🛠️ Tech Stack
 
