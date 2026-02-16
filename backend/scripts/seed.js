@@ -20,8 +20,8 @@ const seedData = async () => {
     const invoice1 = new Invoice({
       invoiceNumber: 'INV-001',
       customerName: 'Acme Corporation',
-      issueDate: new Date('2024-01-15'),
-      dueDate: new Date('2024-02-15'),
+      issueDate: new Date('2025-12-15'),
+      dueDate: new Date('2026-01-15'),
       status: 'DRAFT',
       lineItems: [
         {
@@ -43,7 +43,7 @@ const seedData = async () => {
       payments: [
         {
           amount: 1500.00,
-          paymentDate: new Date('2024-01-25')
+          paymentDate: new Date('2025-12-25')
         }
       ]
     });
@@ -55,8 +55,8 @@ const seedData = async () => {
     const invoice2 = new Invoice({
       invoiceNumber: 'INV-002',
       customerName: 'Tech Solutions Ltd',
-      issueDate: new Date('2024-01-20'),
-      dueDate: new Date('2024-02-20'),
+      issueDate: new Date('2025-12-20'),
+      dueDate: new Date('2026-01-20'),
       status: 'DRAFT',
       lineItems: [
         {
@@ -80,8 +80,8 @@ const seedData = async () => {
     const invoice3 = new Invoice({
       invoiceNumber: 'INV-003',
       customerName: 'Global Innovations Inc',
-      issueDate: new Date('2024-01-10'),
-      dueDate: new Date('2024-02-10'),
+      issueDate: new Date('2026-01-10'),
+      dueDate: new Date('2026-02-10'),
       status: 'DRAFT',
       lineItems: [
         {
@@ -93,7 +93,7 @@ const seedData = async () => {
       payments: [
         {
           amount: 3000.00,
-          paymentDate: new Date('2024-01-20')
+          paymentDate: new Date('2026-01-15')
         }
       ]
     });
